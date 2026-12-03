@@ -168,7 +168,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=agrolens
 DB_USER=postgres
-DB_PASSWORD=6379
+DB_PASSWORD=****
 
 PORT=8000
 SECRET_KEY=your_secure_hex_key_here
