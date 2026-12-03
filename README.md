@@ -141,7 +141,7 @@ agrolens/
 ### 1. Database Setup
 Create the PostgreSQL database and user:
 ```sql
-CREATE USER postgres WITH PASSWORD '6379';
+CREATE USER postgres WITH PASSWORD '****';
 CREATE DATABASE agrolens OWNER postgres;
 GRANT ALL PRIVILEGES ON DATABASE agrolens TO postgres;
 ```
